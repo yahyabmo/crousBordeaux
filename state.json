@@ -2,27 +2,16 @@
   "status": "ok",
   "not_found_streak": 0,
   "totals": {
-    "Talence (33400)": 3,
+    "Talence (33400)": 2,
     "Pessac (33600)": 3
   },
   "seen_ids": [
-    "1459",
     "1660",
     "1905",
     "1971",
     "579"
   ],
   "items": [
-    {
-      "tool": 48,
-      "id": 1459,
-      "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
-      "city": "Talence",
-      "rent": 55383,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1459",
-      "first_seen": "2026-12-01T13:08:19.657525+00:00"
-    },
     {
       "tool": 48,
       "id": 1971,
@@ -64,5 +53,17 @@
       "first_seen": "2026-12-02T07:54:19.970027+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "1459": {
+      "tool": 48,
+      "id": 1459,
+      "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
+      "city": "Talence",
+      "rent": 55383,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1459",
+      "first_seen": "2026-12-01T13:08:19.657525+00:00",
+      "missing_runs": 1
+    }
+  }
 }
