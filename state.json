@@ -2,11 +2,10 @@
   "status": "ok",
   "not_found_streak": 0,
   "totals": {
-    "Talence (33400)": 2,
-    "Pessac (33600)": 2
+    "Talence (33400)": 1,
+    "Pessac (33600)": 1
   },
   "seen_ids": [
-    "1660",
     "1971",
     "579"
   ],
@@ -23,16 +22,6 @@
     },
     {
       "tool": 48,
-      "id": 1660,
-      "address": "AVENUE COLLEGNO 33400 TALENCE",
-      "city": "Talence",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660",
-      "first_seen": "2026-12-02T07:56:18.866369+00:00"
-    },
-    {
-      "tool": 48,
       "id": 579,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
@@ -42,5 +31,17 @@
       "first_seen": "2026-11-20T07:24:18.152185+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "1660": {
+      "tool": 48,
+      "id": 1660,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "city": "Talence",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660",
+      "first_seen": "2026-12-02T07:56:18.866369+00:00",
+      "missing_runs": 1
+    }
+  }
 }
