@@ -98,22 +98,22 @@
     },
     {
       "tool": 48,
-      "id": 2915,
-      "address": "20 Rue de Naudet 33170 GRADIGNAN",
-      "city": "Pessac",
-      "rent": 28200,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2915",
-      "first_seen": "2026-12-04T08:40:36.125489+00:00"
-    },
-    {
-      "tool": 48,
       "id": 3246,
       "address": "1 Allée Paul Pascal Pessac 33600 PESSAC",
       "city": "Pessac",
       "rent": 40822,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3246",
+      "first_seen": "2026-12-04T08:40:36.125489+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 1902,
+      "address": "7 avenue PEY BERLAND 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902",
       "first_seen": "2026-12-04T08:40:36.125489+00:00"
     },
     {
@@ -148,12 +148,12 @@
     },
     {
       "tool": 48,
-      "id": 1902,
-      "address": "7 avenue PEY BERLAND 33600 PESSAC",
+      "id": 579,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
-      "rent": 26400,
+      "rent": 72151,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902",
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/579",
       "first_seen": "2026-12-04T08:40:36.125489+00:00"
     },
     {
@@ -164,16 +164,6 @@
       "rent": 37403,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1347",
-      "first_seen": "2026-12-04T08:40:36.125489+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 579,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 72151,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/579",
       "first_seen": "2026-12-04T08:40:36.125489+00:00"
     },
     {
@@ -205,6 +195,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
       "first_seen": "2026-12-04T09:10:34.881437+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2915,
+      "address": "20 Rue de Naudet 33170 GRADIGNAN",
+      "city": "Pessac",
+      "rent": 28200,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2915",
+      "first_seen": "2026-12-04T08:40:36.125489+00:00"
     }
   ],
   "pending_gone": {}
