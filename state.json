@@ -2,13 +2,12 @@
   "status": "ok",
   "not_found_streak": 0,
   "totals": {
-    "Talence (33400)": 3,
-    "Pessac (33600)": 12
+    "Talence (33400)": 2,
+    "Pessac (33600)": 11
   },
   "seen_ids": [
     "145",
     "1459",
-    "1707",
     "1902",
     "1905",
     "2249",
@@ -40,16 +39,6 @@
       "rent": 55383,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1459",
-      "first_seen": "2026-12-04T08:40:36.125489+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 1707,
-      "address": "AVENUE COLLEGNO 33400 TALENCE",
-      "city": "Talence",
-      "rent": 37500,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707",
       "first_seen": "2026-12-04T08:40:36.125489+00:00"
     },
     {
@@ -163,5 +152,17 @@
       "first_seen": "2026-12-04T08:40:36.125489+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "1707": {
+      "tool": 48,
+      "id": 1707,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "city": "Talence",
+      "rent": 37500,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707",
+      "first_seen": "2026-12-04T08:40:36.125489+00:00",
+      "missing_runs": 1
+    }
+  }
 }
