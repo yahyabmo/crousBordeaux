@@ -3,13 +3,12 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 1,
-    "Pessac (33600)": 11
+    "Pessac (33600)": 10
   },
   "seen_ids": [
     "145",
     "1566",
     "1902",
-    "1905",
     "2249",
     "2282",
     "249",
@@ -57,16 +56,6 @@
       "rent": 72151,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/579",
-      "first_seen": "2026-12-04T08:40:36.125489+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 1905,
-      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 40623,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1905",
       "first_seen": "2026-12-04T08:40:36.125489+00:00"
     },
     {
@@ -130,5 +119,17 @@
       "first_seen": "2026-12-04T08:40:36.125489+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "1905": {
+      "tool": 48,
+      "id": 1905,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 40623,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1905",
+      "first_seen": "2026-12-04T08:40:36.125489+00:00",
+      "missing_runs": 1
+    }
+  }
 }
