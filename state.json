@@ -16,16 +16,6 @@
   "items": [
     {
       "tool": 48,
-      "id": 1971,
-      "address": "10 AV PREVOST 33400 TALENCE",
-      "city": "Talence",
-      "rent": 42134,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1971",
-      "first_seen": "2026-11-26T07:01:01.140068+00:00"
-    },
-    {
-      "tool": 48,
       "id": 513,
       "address": "10 AV PREVOST 33400 TALENCE",
       "city": "Talence",
@@ -33,6 +23,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/513",
       "first_seen": "2026-12-02T13:10:33.940325+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 1971,
+      "address": "10 AV PREVOST 33400 TALENCE",
+      "city": "Talence",
+      "rent": 42134,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1971",
+      "first_seen": "2026-11-26T07:01:01.140068+00:00"
     },
     {
       "tool": 48,
