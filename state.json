@@ -3,7 +3,7 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 5,
-    "Pessac (33600)": 13
+    "Pessac (33600)": 15
   },
   "seen_ids": [
     "1347",
@@ -19,8 +19,10 @@
     "2572",
     "2915",
     "3246",
+    "330",
     "513",
     "531",
+    "569",
     "579",
     "700"
   ],
@@ -177,6 +179,16 @@
     },
     {
       "tool": 48,
+      "id": 569,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 45856,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
+      "first_seen": "2026-12-04T08:42:23.456869+00:00"
+    },
+    {
+      "tool": 48,
       "id": 579,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
@@ -194,6 +206,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1347",
       "first_seen": "2026-12-04T08:40:36.125489+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 330,
+      "address": "8 Rue Lucie Aubrac 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 39755,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330",
+      "first_seen": "2026-12-04T08:42:23.456869+00:00"
     }
   ],
   "pending_gone": {}
