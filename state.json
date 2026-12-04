@@ -73,16 +73,6 @@
     },
     {
       "tool": 48,
-      "id": 1905,
-      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 40623,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1905",
-      "first_seen": "2026-12-04T08:40:36.125489+00:00"
-    },
-    {
-      "tool": 48,
       "id": 2249,
       "address": "9 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
@@ -133,12 +123,12 @@
     },
     {
       "tool": 48,
-      "id": 2915,
-      "address": "20 Rue de Naudet 33170 GRADIGNAN",
+      "id": 1905,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
       "city": "Pessac",
-      "rent": 28200,
+      "rent": 40623,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2915",
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1905",
       "first_seen": "2026-12-04T08:40:36.125489+00:00"
     },
     {
@@ -150,6 +140,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330",
       "first_seen": "2026-12-04T08:42:23.456869+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2915,
+      "address": "20 Rue de Naudet 33170 GRADIGNAN",
+      "city": "Pessac",
+      "rent": 28200,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2915",
+      "first_seen": "2026-12-04T08:40:36.125489+00:00"
     }
   ],
   "pending_gone": {}
