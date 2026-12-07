@@ -32,22 +32,22 @@
     },
     {
       "tool": 48,
-      "id": 1707,
-      "address": "AVENUE COLLEGNO 33400 TALENCE",
-      "city": "Talence",
-      "rent": 37500,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707",
-      "first_seen": "2026-12-07T13:40:33.486459+00:00"
-    },
-    {
-      "tool": 48,
       "id": 500,
       "address": "10 AV PREVOST 33400 TALENCE",
       "city": "Talence",
       "rent": 36871,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/500",
+      "first_seen": "2026-12-07T13:40:33.486459+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 1707,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "city": "Talence",
+      "rent": 37500,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707",
       "first_seen": "2026-12-07T13:40:33.486459+00:00"
     },
     {
