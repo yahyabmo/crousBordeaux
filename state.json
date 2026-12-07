@@ -3,14 +3,13 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 3,
-    "Pessac (33600)": 11
+    "Pessac (33600)": 10
   },
   "seen_ids": [
     "145",
     "1707",
     "1905",
     "2249",
-    "2282",
     "242",
     "249",
     "2805",
@@ -72,26 +71,6 @@
     },
     {
       "tool": 48,
-      "id": 2282,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
-      "first_seen": "2026-12-04T09:10:34.881437+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 242,
-      "address": "2 Esplanade des Antilles 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 37806,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/242",
-      "first_seen": "2026-12-07T13:36:19.352295+00:00"
-    },
-    {
-      "tool": 48,
       "id": 1905,
       "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
       "city": "Pessac",
@@ -112,16 +91,6 @@
     },
     {
       "tool": 48,
-      "id": 2808,
-      "address": "5 Allée Maine de Biran 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808",
-      "first_seen": "2026-12-07T07:28:20.279503+00:00"
-    },
-    {
-      "tool": 48,
       "id": 2249,
       "address": "9 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
@@ -139,7 +108,39 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145",
       "first_seen": "2026-12-03T07:24:17.851573+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2808,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808",
+      "first_seen": "2026-12-07T07:28:20.279503+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 242,
+      "address": "2 Esplanade des Antilles 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 37806,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/242",
+      "first_seen": "2026-12-07T13:36:19.352295+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "2282": {
+      "tool": 48,
+      "id": 2282,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
+      "first_seen": "2026-12-04T09:10:34.881437+00:00",
+      "missing_runs": 1
+    }
+  }
 }
