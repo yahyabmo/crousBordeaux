@@ -3,12 +3,13 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 0,
-    "Pessac (33600)": 7
+    "Pessac (33600)": 8
   },
   "seen_ids": [
     "145",
     "2249",
     "2282",
+    "242",
     "249",
     "2808",
     "579",
@@ -67,6 +68,16 @@
     },
     {
       "tool": 48,
+      "id": 2808,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808",
+      "first_seen": "2026-12-07T07:28:20.279503+00:00"
+    },
+    {
+      "tool": 48,
       "id": 2282,
       "address": "9 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
@@ -77,13 +88,13 @@
     },
     {
       "tool": 48,
-      "id": 2808,
-      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "id": 242,
+      "address": "2 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
-      "rent": 26400,
+      "rent": 37806,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808",
-      "first_seen": "2026-12-07T07:28:20.279503+00:00"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/242",
+      "first_seen": "2026-12-07T13:36:19.352295+00:00"
     }
   ],
   "pending_gone": {}
