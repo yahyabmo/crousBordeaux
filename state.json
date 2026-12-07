@@ -39,16 +39,6 @@
     },
     {
       "tool": 48,
-      "id": 145,
-      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 62505,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145",
-      "first_seen": "2026-12-03T07:24:17.851573+00:00"
-    },
-    {
-      "tool": 48,
       "id": 584,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
@@ -66,16 +56,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
       "first_seen": "2026-12-04T09:10:34.881437+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 579,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 72151,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/579",
-      "first_seen": "2026-12-04T08:40:36.125489+00:00"
     },
     {
       "tool": 48,
@@ -106,6 +86,26 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808",
       "first_seen": "2026-12-07T07:28:20.279503+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 145,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 62505,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145",
+      "first_seen": "2026-12-03T07:24:17.851573+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 579,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 72151,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/579",
+      "first_seen": "2026-12-04T08:40:36.125489+00:00"
     }
   ],
   "pending_gone": {}
