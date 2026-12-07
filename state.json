@@ -89,16 +89,6 @@
     },
     {
       "tool": 48,
-      "id": 3246,
-      "address": "1 Allée Paul Pascal Pessac 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 40822,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3246",
-      "first_seen": "2026-12-07T11:38:24.331320+00:00"
-    },
-    {
-      "tool": 48,
       "id": 2282,
       "address": "9 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
@@ -106,6 +96,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
       "first_seen": "2026-12-04T09:10:34.881437+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 3246,
+      "address": "1 Allée Paul Pascal Pessac 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 40822,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3246",
+      "first_seen": "2026-12-07T11:38:24.331320+00:00"
     }
   ],
   "pending_gone": {}
