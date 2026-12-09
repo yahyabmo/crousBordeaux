@@ -3,11 +3,13 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 0,
-    "Pessac (33600)": 3
+    "Pessac (33600)": 5
   },
   "seen_ids": [
+    "138",
     "145",
     "249",
+    "569",
     "584"
   ],
   "items": [
@@ -40,6 +42,26 @@
       "bedroomCount": 4,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
       "first_seen": "2026-12-04T14:12:20.534519+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 569,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 45856,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
+      "first_seen": "2026-12-09T14:18:20.131191+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 138,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 40623,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/138",
+      "first_seen": "2026-12-09T14:18:20.131191+00:00"
     }
   ],
   "pending_gone": {}
