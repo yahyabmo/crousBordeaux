@@ -2,7 +2,7 @@
   "status": "ok",
   "not_found_streak": 0,
   "totals": {
-    "Talence (33400)": 2,
+    "Talence (33400)": 3,
     "Pessac (33600)": 6
   },
   "seen_ids": [
@@ -11,6 +11,7 @@
     "145",
     "1566",
     "249",
+    "546",
     "569",
     "584"
   ],
@@ -34,6 +35,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1438",
       "first_seen": "2026-12-09T14:22:18.296198+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 546,
+      "address": "10 AV PREVOST 33400 TALENCE",
+      "city": "Talence",
+      "rent": 39293,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/546",
+      "first_seen": "2026-12-09T14:24:21.077084+00:00"
     },
     {
       "tool": 48,
