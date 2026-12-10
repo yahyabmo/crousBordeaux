@@ -2,8 +2,8 @@
   "status": "ok",
   "not_found_streak": 0,
   "totals": {
-    "Talence (33400)": 4,
-    "Pessac (33600)": 11
+    "Talence (33400)": 5,
+    "Pessac (33600)": 12
   },
   "seen_ids": [
     "138",
@@ -11,6 +11,7 @@
     "145",
     "1483",
     "1566",
+    "1660",
     "1902",
     "1905",
     "2249",
@@ -60,6 +61,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1483",
       "first_seen": "2026-12-10T07:42:18.138696+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 1660,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "city": "Talence",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660",
+      "first_seen": "2026-12-10T07:46:18.526641+00:00"
     },
     {
       "tool": 48,
@@ -133,16 +144,6 @@
     },
     {
       "tool": 48,
-      "id": 2282,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
-      "first_seen": "2026-12-10T07:40:32.774626+00:00"
-    },
-    {
-      "tool": 48,
       "id": 1902,
       "address": "7 avenue PEY BERLAND 33600 PESSAC",
       "city": "Pessac",
@@ -150,6 +151,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902",
       "first_seen": "2026-12-10T07:44:16.939826+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2282,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
+      "first_seen": "2026-12-10T07:40:32.774626+00:00"
     }
   ],
   "pending_gone": {}
