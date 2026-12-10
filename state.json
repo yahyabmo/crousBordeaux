@@ -141,17 +141,5 @@
       "first_seen": "2026-12-03T07:24:17.851573+00:00"
     }
   ],
-  "pending_gone": {
-    "1902": {
-      "tool": 48,
-      "id": 1902,
-      "address": "7 avenue PEY BERLAND 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902",
-      "first_seen": "2026-12-10T07:44:16.939826+00:00",
-      "missing_runs": 1
-    }
-  }
+  "pending_gone": {}
 }
