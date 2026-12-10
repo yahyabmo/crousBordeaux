@@ -174,17 +174,5 @@
       "first_seen": "2026-12-10T08:00:58.832838+00:00"
     }
   ],
-  "pending_gone": {
-    "546": {
-      "tool": 48,
-      "id": 546,
-      "address": "10 AV PREVOST 33400 TALENCE",
-      "city": "Talence",
-      "rent": 39293,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/546",
-      "first_seen": "2026-12-09T14:24:21.077084+00:00",
-      "missing_runs": 1
-    }
-  }
+  "pending_gone": {}
 }
