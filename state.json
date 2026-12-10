@@ -3,13 +3,14 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 3,
-    "Pessac (33600)": 6
+    "Pessac (33600)": 7
   },
   "seen_ids": [
     "138",
     "1438",
     "145",
     "1566",
+    "2249",
     "249",
     "546",
     "569",
@@ -95,6 +96,16 @@
       "bedroomCount": 4,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
       "first_seen": "2026-12-04T14:12:20.534519+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2249,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2249",
+      "first_seen": "2026-12-10T07:10:41.323166+00:00"
     }
   ],
   "pending_gone": {}
