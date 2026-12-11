@@ -22,16 +22,6 @@
   "items": [
     {
       "tool": 48,
-      "id": 558,
-      "address": "10 AV PREVOST 33400 TALENCE",
-      "city": "Talence",
-      "rent": 42018,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/558",
-      "first_seen": "2026-12-10T08:20:31.940382+00:00"
-    },
-    {
-      "tool": 48,
       "id": 1438,
       "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
       "city": "Talence",
@@ -52,6 +42,26 @@
     },
     {
       "tool": 48,
+      "id": 558,
+      "address": "10 AV PREVOST 33400 TALENCE",
+      "city": "Talence",
+      "rent": 42018,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/558",
+      "first_seen": "2026-12-10T08:20:31.940382+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 1905,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 40623,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1905",
+      "first_seen": "2026-12-10T07:40:32.774626+00:00"
+    },
+    {
+      "tool": 48,
       "id": 249,
       "address": "2 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
@@ -59,6 +69,26 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249",
       "first_seen": "2026-12-02T13:08:24.267926+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 138,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 40623,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/138",
+      "first_seen": "2026-12-09T14:18:20.131191+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 145,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 62505,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145",
+      "first_seen": "2026-12-03T07:24:17.851573+00:00"
     },
     {
       "tool": 48,
@@ -82,13 +112,13 @@
     },
     {
       "tool": 48,
-      "id": 138,
-      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "id": 330,
+      "address": "8 Rue Lucie Aubrac 33600 PESSAC",
       "city": "Pessac",
-      "rent": 40623,
+      "rent": 39755,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/138",
-      "first_seen": "2026-12-09T14:18:20.131191+00:00"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330",
+      "first_seen": "2026-12-10T08:00:58.832838+00:00"
     },
     {
       "tool": 48,
@@ -102,42 +132,12 @@
     },
     {
       "tool": 48,
-      "id": 145,
-      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 62505,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145",
-      "first_seen": "2026-12-03T07:24:17.851573+00:00"
-    },
-    {
-      "tool": 48,
       "id": 2282,
       "address": "9 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
       "rent": 26400,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
-      "first_seen": "2026-12-10T07:40:32.774626+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 330,
-      "address": "8 Rue Lucie Aubrac 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 39755,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330",
-      "first_seen": "2026-12-10T08:00:58.832838+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 1905,
-      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 40623,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1905",
       "first_seen": "2026-12-10T07:40:32.774626+00:00"
     }
   ],
