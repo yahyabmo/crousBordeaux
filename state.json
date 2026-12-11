@@ -3,7 +3,7 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 3,
-    "Pessac (33600)": 8
+    "Pessac (33600)": 7
   },
   "seen_ids": [
     "1438",
@@ -11,7 +11,6 @@
     "1566",
     "2249",
     "2282",
-    "249",
     "558",
     "569",
     "579",
@@ -50,16 +49,6 @@
     },
     {
       "tool": 48,
-      "id": 249,
-      "address": "2 Esplanade des Antilles 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 59188,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249",
-      "first_seen": "2026-12-02T13:08:24.267926+00:00"
-    },
-    {
-      "tool": 48,
       "id": 145,
       "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
       "city": "Pessac",
@@ -67,16 +56,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145",
       "first_seen": "2026-12-03T07:24:17.851573+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 569,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 45856,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
-      "first_seen": "2026-12-09T14:18:20.131191+00:00"
     },
     {
       "tool": 48,
@@ -117,7 +96,29 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/579",
       "first_seen": "2026-12-11T07:06:17.442558+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 569,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 45856,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
+      "first_seen": "2026-12-09T14:18:20.131191+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "249": {
+      "tool": 48,
+      "id": 249,
+      "address": "2 Esplanade des Antilles 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 59188,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249",
+      "first_seen": "2026-12-02T13:08:24.267926+00:00",
+      "missing_runs": 1
+    }
+  }
 }
