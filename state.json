@@ -3,12 +3,14 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 1,
-    "Pessac (33600)": 3
+    "Pessac (33600)": 5
   },
   "seen_ids": [
     "1566",
+    "2915",
     "579",
-    "584"
+    "584",
+    "700"
   ],
   "items": [
     {
@@ -40,6 +42,26 @@
       "bedroomCount": 4,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
       "first_seen": "2026-12-04T14:12:20.534519+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 700,
+      "address": "20 avenue de BARDANAC 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/700",
+      "first_seen": "2026-12-15T12:30:47.464517+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2915,
+      "address": "20 Rue de Naudet 33170 GRADIGNAN",
+      "city": "Pessac",
+      "rent": 28200,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2915",
+      "first_seen": "2026-12-15T12:30:47.464517+00:00"
     }
   ],
   "pending_gone": {}
