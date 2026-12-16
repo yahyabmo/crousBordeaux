@@ -3,10 +3,11 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 1,
-    "Pessac (33600)": 3
+    "Pessac (33600)": 4
   },
   "seen_ids": [
     "1566",
+    "2572",
     "584",
     "659"
   ],
@@ -40,6 +41,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659",
       "first_seen": "2026-12-16T14:28:19.234025+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2572,
+      "address": "10 Lucie Aubrac 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 45394,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2572",
+      "first_seen": "2026-12-16T14:56:18.024073+00:00"
     }
   ],
   "pending_gone": {}
