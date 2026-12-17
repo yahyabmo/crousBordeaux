@@ -3,7 +3,7 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 6,
-    "Pessac (33600)": 18
+    "Pessac (33600)": 17
   },
   "seen_ids": [
     "1566",
@@ -17,7 +17,6 @@
     "2572",
     "2805",
     "2808",
-    "3246",
     "3282",
     "330",
     "558",
@@ -90,16 +89,6 @@
     },
     {
       "tool": 48,
-      "id": 569,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 45856,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
-      "first_seen": "2026-12-16T15:01:02.333012+00:00"
-    },
-    {
-      "tool": 48,
       "id": 584,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
@@ -107,6 +96,16 @@
       "bedroomCount": 4,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
       "first_seen": "2026-12-04T14:12:20.534519+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 569,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 45856,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
+      "first_seen": "2026-12-16T15:01:02.333012+00:00"
     },
     {
       "tool": 48,
@@ -190,16 +189,6 @@
     },
     {
       "tool": 48,
-      "id": 3246,
-      "address": "1 Allée Paul Pascal Pessac 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 40822,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3246",
-      "first_seen": "2026-12-16T14:58:17.010001+00:00"
-    },
-    {
-      "tool": 48,
       "id": 3282,
       "address": "5 Allée Maine de Biran 33600 PESSAC",
       "city": "Pessac",
@@ -229,5 +218,17 @@
       "first_seen": "2026-12-16T14:56:18.024073+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "3246": {
+      "tool": 48,
+      "id": 3246,
+      "address": "1 Allée Paul Pascal Pessac 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 40822,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3246",
+      "first_seen": "2026-12-16T14:58:17.010001+00:00",
+      "missing_runs": 1
+    }
+  }
 }
