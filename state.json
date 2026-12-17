@@ -3,7 +3,7 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 4,
-    "Pessac (33600)": 12
+    "Pessac (33600)": 11
   },
   "seen_ids": [
     "1566",
@@ -13,7 +13,6 @@
     "249",
     "2572",
     "2805",
-    "3282",
     "330",
     "569",
     "584",
@@ -122,16 +121,6 @@
     },
     {
       "tool": 48,
-      "id": 3282,
-      "address": "5 Allée Maine de Biran 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 60000,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3282",
-      "first_seen": "2026-12-16T15:01:02.333012+00:00"
-    },
-    {
-      "tool": 48,
       "id": 2158,
       "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
       "city": "Pessac",
@@ -141,5 +130,17 @@
       "first_seen": "2026-12-16T15:01:02.333012+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "3282": {
+      "tool": 48,
+      "id": 3282,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 60000,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3282",
+      "first_seen": "2026-12-16T15:01:02.333012+00:00",
+      "missing_runs": 1
+    }
+  }
 }
