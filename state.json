@@ -89,16 +89,6 @@
     },
     {
       "tool": 48,
-      "id": 584,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 37925,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
-      "first_seen": "2026-12-04T14:12:20.534519+00:00"
-    },
-    {
-      "tool": 48,
       "id": 569,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
@@ -106,6 +96,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
       "first_seen": "2026-12-16T15:01:02.333012+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 584,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 37925,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
+      "first_seen": "2026-12-04T14:12:20.534519+00:00"
     },
     {
       "tool": 48,
@@ -159,16 +159,6 @@
     },
     {
       "tool": 48,
-      "id": 2158,
-      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 39518,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158",
-      "first_seen": "2026-12-16T15:01:02.333012+00:00"
-    },
-    {
-      "tool": 48,
       "id": 2572,
       "address": "10 Lucie Aubrac 33600 PESSAC",
       "city": "Pessac",
@@ -176,6 +166,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2572",
       "first_seen": "2026-12-16T14:56:18.024073+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2158,
+      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 39518,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158",
+      "first_seen": "2026-12-16T15:01:02.333012+00:00"
     },
     {
       "tool": 48,
@@ -218,17 +218,5 @@
       "first_seen": "2026-12-16T15:02:18.397009+00:00"
     }
   ],
-  "pending_gone": {
-    "1902": {
-      "tool": 48,
-      "id": 1902,
-      "address": "7 avenue PEY BERLAND 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902",
-      "first_seen": "2026-12-16T15:02:18.397009+00:00",
-      "missing_runs": 1
-    }
-  }
+  "pending_gone": {}
 }
