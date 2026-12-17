@@ -2,12 +2,11 @@
   "status": "ok",
   "not_found_streak": 0,
   "totals": {
-    "Talence (33400)": 6,
+    "Talence (33400)": 5,
     "Pessac (33600)": 17
   },
   "seen_ids": [
     "1566",
-    "1606",
     "1660",
     "1673",
     "2158",
@@ -27,16 +26,6 @@
     "700"
   ],
   "items": [
-    {
-      "tool": 48,
-      "id": 1606,
-      "address": "32 - 36 CHEMIN DE POMEROL 33000 BORDEAUX",
-      "city": "Talence",
-      "rent": 46049,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1606",
-      "first_seen": "2026-12-16T15:01:02.333012+00:00"
-    },
     {
       "tool": 48,
       "id": 1566,
@@ -89,16 +78,6 @@
     },
     {
       "tool": 48,
-      "id": 569,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 45856,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
-      "first_seen": "2026-12-16T15:01:02.333012+00:00"
-    },
-    {
-      "tool": 48,
       "id": 584,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
@@ -106,6 +85,16 @@
       "bedroomCount": 4,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
       "first_seen": "2026-12-04T14:12:20.534519+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 569,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 45856,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
+      "first_seen": "2026-12-16T15:01:02.333012+00:00"
     },
     {
       "tool": 48,
@@ -199,16 +188,6 @@
     },
     {
       "tool": 48,
-      "id": 2572,
-      "address": "10 Lucie Aubrac 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 45394,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2572",
-      "first_seen": "2026-12-16T14:56:18.024073+00:00"
-    },
-    {
-      "tool": 48,
       "id": 2158,
       "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
       "city": "Pessac",
@@ -216,7 +195,29 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158",
       "first_seen": "2026-12-16T15:01:02.333012+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2572,
+      "address": "10 Lucie Aubrac 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 45394,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2572",
+      "first_seen": "2026-12-16T14:56:18.024073+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "1606": {
+      "tool": 48,
+      "id": 1606,
+      "address": "32 - 36 CHEMIN DE POMEROL 33000 BORDEAUX",
+      "city": "Talence",
+      "rent": 46049,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1606",
+      "first_seen": "2026-12-16T15:01:02.333012+00:00",
+      "missing_runs": 1
+    }
+  }
 }
