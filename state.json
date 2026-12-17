@@ -58,16 +58,6 @@
     },
     {
       "tool": 48,
-      "id": 2805,
-      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
-      "city": "Talence",
-      "rent": 39486,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
-      "first_seen": "2026-12-16T14:58:17.010001+00:00"
-    },
-    {
-      "tool": 48,
       "id": 558,
       "address": "10 AV PREVOST 33400 TALENCE",
       "city": "Talence",
@@ -75,6 +65,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/558",
       "first_seen": "2026-12-17T07:32:25.331454+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2805,
+      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
+      "city": "Talence",
+      "rent": 39486,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
+      "first_seen": "2026-12-16T14:58:17.010001+00:00"
     },
     {
       "tool": 48,
