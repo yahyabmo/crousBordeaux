@@ -85,16 +85,6 @@
     },
     {
       "tool": 48,
-      "id": 2808,
-      "address": "5 Allée Maine de Biran 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808",
-      "first_seen": "2026-12-16T15:01:02.333012+00:00"
-    },
-    {
-      "tool": 48,
       "id": 3282,
       "address": "5 Allée Maine de Biran 33600 PESSAC",
       "city": "Pessac",
@@ -172,6 +162,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2270",
       "first_seen": "2026-12-17T07:50:35.299582+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2808,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808",
+      "first_seen": "2026-12-16T15:01:02.333012+00:00"
     }
   ],
   "pending_gone": {}
