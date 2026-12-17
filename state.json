@@ -24,13 +24,13 @@
   "items": [
     {
       "tool": 48,
-      "id": 1660,
-      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "id": 2805,
+      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
       "city": "Talence",
-      "rent": 26400,
+      "rent": 39486,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660",
-      "first_seen": "2026-12-17T07:40:32.412764+00:00"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
+      "first_seen": "2026-12-16T14:58:17.010001+00:00"
     },
     {
       "tool": 48,
@@ -54,13 +54,13 @@
     },
     {
       "tool": 48,
-      "id": 2805,
-      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
+      "id": 1660,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
       "city": "Talence",
-      "rent": 39486,
+      "rent": 26400,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
-      "first_seen": "2026-12-16T14:58:17.010001+00:00"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660",
+      "first_seen": "2026-12-17T07:40:32.412764+00:00"
     },
     {
       "tool": 48,
