@@ -3,7 +3,7 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 6,
-    "Pessac (33600)": 17
+    "Pessac (33600)": 18
   },
   "seen_ids": [
     "1566",
@@ -12,6 +12,7 @@
     "1673",
     "2158",
     "2249",
+    "2270",
     "249",
     "2572",
     "2805",
@@ -199,6 +200,16 @@
     },
     {
       "tool": 48,
+      "id": 2572,
+      "address": "10 Lucie Aubrac 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 45394,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2572",
+      "first_seen": "2026-12-16T14:56:18.024073+00:00"
+    },
+    {
+      "tool": 48,
       "id": 2158,
       "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
       "city": "Pessac",
@@ -209,13 +220,13 @@
     },
     {
       "tool": 48,
-      "id": 2572,
-      "address": "10 Lucie Aubrac 33600 PESSAC",
+      "id": 2270,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
-      "rent": 45394,
+      "rent": 28200,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2572",
-      "first_seen": "2026-12-16T14:56:18.024073+00:00"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2270",
+      "first_seen": "2026-12-17T07:50:35.299582+00:00"
     }
   ],
   "pending_gone": {}
