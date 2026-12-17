@@ -76,16 +76,6 @@
     },
     {
       "tool": 48,
-      "id": 584,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 37925,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
-      "first_seen": "2026-12-04T14:12:20.534519+00:00"
-    },
-    {
-      "tool": 48,
       "id": 569,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
@@ -93,6 +83,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
       "first_seen": "2026-12-16T15:01:02.333012+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 584,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 37925,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
+      "first_seen": "2026-12-04T14:12:20.534519+00:00"
     },
     {
       "tool": 48,
@@ -113,16 +113,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/670",
       "first_seen": "2026-12-16T15:02:18.397009+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 2270,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 28200,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2270",
-      "first_seen": "2026-12-17T07:50:35.299582+00:00"
     },
     {
       "tool": 48,
@@ -166,6 +156,16 @@
     },
     {
       "tool": 48,
+      "id": 2572,
+      "address": "10 Lucie Aubrac 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 45394,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2572",
+      "first_seen": "2026-12-16T14:56:18.024073+00:00"
+    },
+    {
+      "tool": 48,
       "id": 2158,
       "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
       "city": "Pessac",
@@ -176,13 +176,13 @@
     },
     {
       "tool": 48,
-      "id": 2572,
-      "address": "10 Lucie Aubrac 33600 PESSAC",
+      "id": 2270,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
-      "rent": 45394,
+      "rent": 28200,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2572",
-      "first_seen": "2026-12-16T14:56:18.024073+00:00"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2270",
+      "first_seen": "2026-12-17T07:50:35.299582+00:00"
     }
   ],
   "pending_gone": {}
