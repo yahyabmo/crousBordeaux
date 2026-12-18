@@ -2,12 +2,11 @@
   "status": "ok",
   "not_found_streak": 0,
   "totals": {
-    "Talence (33400)": 3,
-    "Pessac (33600)": 14
+    "Talence (33400)": 2,
+    "Pessac (33600)": 13
   },
   "seen_ids": [
     "1566",
-    "1660",
     "1673",
     "1902",
     "2158",
@@ -44,16 +43,6 @@
     },
     {
       "tool": 48,
-      "id": 1660,
-      "address": "AVENUE COLLEGNO 33400 TALENCE",
-      "city": "Talence",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660",
-      "first_seen": "2026-12-17T07:40:32.412764+00:00"
-    },
-    {
-      "tool": 48,
       "id": 249,
       "address": "2 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
@@ -61,16 +50,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249",
       "first_seen": "2026-12-16T15:01:02.333012+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 584,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 37925,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
-      "first_seen": "2026-12-04T14:12:20.534519+00:00"
     },
     {
       "tool": 48,
@@ -84,13 +63,13 @@
     },
     {
       "tool": 48,
-      "id": 2808,
-      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "id": 584,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808",
-      "first_seen": "2026-12-18T09:10:55.871156+00:00"
+      "rent": 37925,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
+      "first_seen": "2026-12-04T14:12:20.534519+00:00"
     },
     {
       "tool": 48,
@@ -120,6 +99,16 @@
       "rent": 28200,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659",
+      "first_seen": "2026-12-18T09:10:55.871156+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2808,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808",
       "first_seen": "2026-12-18T09:10:55.871156+00:00"
     },
     {
@@ -164,15 +153,15 @@
     }
   ],
   "pending_gone": {
-    "394": {
+    "1660": {
       "tool": 48,
-      "id": 394,
-      "address": "Avenue des Facultés 33400 TALENCE",
+      "id": 1660,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
       "city": "Talence",
-      "rent": 39937,
+      "rent": 26400,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/394",
-      "first_seen": "2026-12-18T09:10:55.871156+00:00",
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660",
+      "first_seen": "2026-12-17T07:40:32.412764+00:00",
       "missing_runs": 1
     }
   }
