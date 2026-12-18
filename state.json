@@ -2,8 +2,8 @@
   "status": "ok",
   "not_found_streak": 0,
   "totals": {
-    "Talence (33400)": 5,
-    "Pessac (33600)": 16
+    "Talence (33400)": 4,
+    "Pessac (33600)": 15
   },
   "seen_ids": [
     "1566",
@@ -13,7 +13,6 @@
     "2158",
     "2294",
     "249",
-    "2805",
     "2808",
     "330",
     "394",
@@ -24,16 +23,6 @@
     "700"
   ],
   "items": [
-    {
-      "tool": 48,
-      "id": 2805,
-      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
-      "city": "Talence",
-      "rent": 39486,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
-      "first_seen": "2026-12-16T14:58:17.010001+00:00"
-    },
     {
       "tool": 48,
       "id": 1566,
@@ -185,5 +174,17 @@
       "first_seen": "2026-12-18T09:10:55.871156+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "2805": {
+      "tool": 48,
+      "id": 2805,
+      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
+      "city": "Talence",
+      "rent": 39486,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
+      "first_seen": "2026-12-16T14:58:17.010001+00:00",
+      "missing_runs": 1
+    }
+  }
 }
