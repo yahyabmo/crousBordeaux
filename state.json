@@ -43,26 +43,6 @@
     },
     {
       "tool": 48,
-      "id": 1902,
-      "address": "7 avenue PEY BERLAND 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902",
-      "first_seen": "2026-12-18T09:10:55.871156+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 249,
-      "address": "2 Esplanade des Antilles 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 59188,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249",
-      "first_seen": "2026-12-16T15:01:02.333012+00:00"
-    },
-    {
-      "tool": 48,
       "id": 584,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
@@ -133,12 +113,22 @@
     },
     {
       "tool": 48,
-      "id": 330,
-      "address": "8 Rue Lucie Aubrac 33600 PESSAC",
+      "id": 1902,
+      "address": "7 avenue PEY BERLAND 33600 PESSAC",
       "city": "Pessac",
-      "rent": 39755,
+      "rent": 26400,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330",
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902",
+      "first_seen": "2026-12-18T09:10:55.871156+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 249,
+      "address": "2 Esplanade des Antilles 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 59188,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249",
       "first_seen": "2026-12-16T15:01:02.333012+00:00"
     },
     {
@@ -149,6 +139,16 @@
       "rent": 45856,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569",
+      "first_seen": "2026-12-16T15:01:02.333012+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 330,
+      "address": "8 Rue Lucie Aubrac 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 39755,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330",
       "first_seen": "2026-12-16T15:01:02.333012+00:00"
     }
   ],
