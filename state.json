@@ -3,7 +3,7 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 3,
-    "Pessac (33600)": 14
+    "Pessac (33600)": 13
   },
   "seen_ids": [
     "145",
@@ -17,7 +17,6 @@
     "2808",
     "330",
     "584",
-    "659",
     "670",
     "700"
   ],
@@ -61,16 +60,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249",
       "first_seen": "2026-12-16T15:01:02.333012+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 659,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 28200,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659",
-      "first_seen": "2026-12-18T09:10:55.871156+00:00"
     },
     {
       "tool": 48,
@@ -134,16 +123,6 @@
     },
     {
       "tool": 48,
-      "id": 584,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 37925,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
-      "first_seen": "2026-12-04T14:12:20.534519+00:00"
-    },
-    {
-      "tool": 48,
       "id": 2282,
       "address": "9 Esplanade des Antilles 33600 PESSAC",
       "city": "Pessac",
@@ -151,6 +130,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
       "first_seen": "2026-12-18T14:26:39.602265+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 584,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 37925,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584",
+      "first_seen": "2026-12-04T14:12:20.534519+00:00"
     },
     {
       "tool": 48,
@@ -163,5 +152,17 @@
       "first_seen": "2026-12-18T09:10:55.871156+00:00"
     }
   ],
-  "pending_gone": {}
+  "pending_gone": {
+    "659": {
+      "tool": 48,
+      "id": 659,
+      "address": "20 avenue de BARDANAC 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 28200,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659",
+      "first_seen": "2026-12-18T09:10:55.871156+00:00",
+      "missing_runs": 1
+    }
+  }
 }
