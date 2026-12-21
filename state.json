@@ -152,17 +152,5 @@
       "first_seen": "2026-12-18T09:10:55.871156+00:00"
     }
   ],
-  "pending_gone": {
-    "659": {
-      "tool": 48,
-      "id": 659,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 28200,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659",
-      "first_seen": "2026-12-18T09:10:55.871156+00:00",
-      "missing_runs": 1
-    }
-  }
+  "pending_gone": {}
 }
