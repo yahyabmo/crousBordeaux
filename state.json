@@ -183,16 +183,6 @@
     },
     {
       "tool": 48,
-      "id": 417,
-      "address": "3 Rue du 19 Mars 1962 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 39641,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/417",
-      "first_seen": "2026-12-23T14:06:22.446323+00:00"
-    },
-    {
-      "tool": 48,
       "id": 569,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "city": "Pessac",
@@ -210,6 +200,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330",
       "first_seen": "2026-12-23T14:04:20.557155+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 417,
+      "address": "3 Rue du 19 Mars 1962 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 39641,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/417",
+      "first_seen": "2026-12-23T14:06:22.446323+00:00"
     },
     {
       "tool": 48,
