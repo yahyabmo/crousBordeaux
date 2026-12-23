@@ -3,7 +3,7 @@
   "not_found_streak": 0,
   "totals": {
     "Talence (33400)": 9,
-    "Pessac (33600)": 17
+    "Pessac (33600)": 18
   },
   "seen_ids": [
     "1347",
@@ -26,6 +26,7 @@
     "558",
     "569",
     "584",
+    "659",
     "670",
     "700"
   ],
@@ -39,6 +40,16 @@
       "bedroomCount": 4,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1566",
       "first_seen": "2026-12-09T14:20:33.813438+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2805,
+      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
+      "city": "Talence",
+      "rent": 39486,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
+      "first_seen": "2026-12-23T13:54:24.894249+00:00"
     },
     {
       "tool": 48,
@@ -62,13 +73,23 @@
     },
     {
       "tool": 48,
-      "id": 2805,
-      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
+      "id": 558,
+      "address": "10 AV PREVOST 33400 TALENCE",
       "city": "Talence",
-      "rent": 39486,
+      "rent": 42018,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
-      "first_seen": "2026-12-23T13:54:24.894249+00:00"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/558",
+      "first_seen": "2026-12-23T14:10:33.614687+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 1541,
+      "address": "10 rue Robert ESCARPIT 33600 PESSAC",
+      "city": "Talence",
+      "rent": 44172,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1541",
+      "first_seen": "2026-12-23T14:10:33.614687+00:00"
     },
     {
       "tool": 48,
@@ -82,16 +103,6 @@
     },
     {
       "tool": 48,
-      "id": 558,
-      "address": "10 AV PREVOST 33400 TALENCE",
-      "city": "Talence",
-      "rent": 42018,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/558",
-      "first_seen": "2026-12-23T14:10:33.614687+00:00"
-    },
-    {
-      "tool": 48,
       "id": 1707,
       "address": "AVENUE COLLEGNO 33400 TALENCE",
       "city": "Talence",
@@ -99,16 +110,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707",
       "first_seen": "2026-12-23T14:12:24.892870+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 1541,
-      "address": "10 rue Robert ESCARPIT 33600 PESSAC",
-      "city": "Talence",
-      "rent": 44172,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1541",
-      "first_seen": "2026-12-23T14:10:33.614687+00:00"
     },
     {
       "tool": 48,
@@ -159,16 +160,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/700",
       "first_seen": "2026-12-18T09:10:55.871156+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 2282,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
-      "first_seen": "2026-12-18T14:26:39.602265+00:00"
     },
     {
       "tool": 48,
@@ -249,6 +240,26 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1347",
       "first_seen": "2026-12-23T14:12:24.892870+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2282,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
+      "first_seen": "2026-12-18T14:26:39.602265+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 659,
+      "address": "20 avenue de BARDANAC 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 28200,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659",
+      "first_seen": "2026-12-23T14:14:22.564967+00:00"
     }
   ],
   "pending_gone": {}
