@@ -2,15 +2,18 @@
   "status": "ok",
   "not_found_streak": 0,
   "totals": {
-    "Talence (33400)": 7,
-    "Pessac (33600)": 15
+    "Talence (33400)": 9,
+    "Pessac (33600)": 17
   },
   "seen_ids": [
+    "1347",
     "1438",
     "145",
     "1459",
     "1541",
     "1566",
+    "1606",
+    "1707",
     "1902",
     "1905",
     "2158",
@@ -89,6 +92,16 @@
     },
     {
       "tool": 48,
+      "id": 1707,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "city": "Talence",
+      "rent": 37500,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707",
+      "first_seen": "2026-12-23T14:12:24.892870+00:00"
+    },
+    {
+      "tool": 48,
       "id": 1541,
       "address": "10 rue Robert ESCARPIT 33600 PESSAC",
       "city": "Talence",
@@ -96,6 +109,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1541",
       "first_seen": "2026-12-23T14:10:33.614687+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 1606,
+      "address": "32 - 36 CHEMIN DE POMEROL 33000 BORDEAUX",
+      "city": "Talence",
+      "rent": 46049,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1606",
+      "first_seen": "2026-12-23T14:12:24.892870+00:00"
     },
     {
       "tool": 48,
@@ -216,6 +239,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158",
       "first_seen": "2026-12-23T14:08:23.519341+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 1347,
+      "address": "6 AVENUE HENRI VIZIOZ 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 37403,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1347",
+      "first_seen": "2026-12-23T14:12:24.892870+00:00"
     }
   ],
   "pending_gone": {}
