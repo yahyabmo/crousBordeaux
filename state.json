@@ -43,6 +43,16 @@
     },
     {
       "tool": 48,
+      "id": 2805,
+      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
+      "city": "Talence",
+      "rent": 39486,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
+      "first_seen": "2026-12-23T13:54:24.894249+00:00"
+    },
+    {
+      "tool": 48,
       "id": 1459,
       "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
       "city": "Talence",
@@ -63,13 +73,23 @@
     },
     {
       "tool": 48,
-      "id": 2805,
-      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
+      "id": 558,
+      "address": "10 AV PREVOST 33400 TALENCE",
       "city": "Talence",
-      "rent": 39486,
+      "rent": 42018,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
-      "first_seen": "2026-12-23T13:54:24.894249+00:00"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/558",
+      "first_seen": "2026-12-23T14:10:33.614687+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 1541,
+      "address": "10 rue Robert ESCARPIT 33600 PESSAC",
+      "city": "Talence",
+      "rent": 44172,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1541",
+      "first_seen": "2026-12-23T14:10:33.614687+00:00"
     },
     {
       "tool": 48,
@@ -83,16 +103,6 @@
     },
     {
       "tool": 48,
-      "id": 558,
-      "address": "10 AV PREVOST 33400 TALENCE",
-      "city": "Talence",
-      "rent": 42018,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/558",
-      "first_seen": "2026-12-23T14:10:33.614687+00:00"
-    },
-    {
-      "tool": 48,
       "id": 1707,
       "address": "AVENUE COLLEGNO 33400 TALENCE",
       "city": "Talence",
@@ -100,16 +110,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707",
       "first_seen": "2026-12-23T14:12:24.892870+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 1541,
-      "address": "10 rue Robert ESCARPIT 33600 PESSAC",
-      "city": "Talence",
-      "rent": 44172,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1541",
-      "first_seen": "2026-12-23T14:10:33.614687+00:00"
     },
     {
       "tool": 48,
@@ -223,16 +223,6 @@
     },
     {
       "tool": 48,
-      "id": 2282,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "city": "Pessac",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
-      "first_seen": "2026-12-18T14:26:39.602265+00:00"
-    },
-    {
-      "tool": 48,
       "id": 1347,
       "address": "6 AVENUE HENRI VIZIOZ 33600 PESSAC",
       "city": "Pessac",
@@ -260,6 +250,16 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/670",
       "first_seen": "2026-12-16T15:02:18.397009+00:00"
+    },
+    {
+      "tool": 48,
+      "id": 2282,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "city": "Pessac",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282",
+      "first_seen": "2026-12-18T14:26:39.602265+00:00"
     }
   ],
   "pending_gone": {}
