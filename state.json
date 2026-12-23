@@ -32,6 +32,16 @@
     },
     {
       "tool": 48,
+      "id": 2805,
+      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
+      "city": "Talence",
+      "rent": 39486,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
+      "first_seen": "2026-12-23T13:54:24.894249+00:00"
+    },
+    {
+      "tool": 48,
       "id": 1459,
       "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
       "city": "Talence",
@@ -49,16 +59,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1438",
       "first_seen": "2026-12-23T13:56:22.282889+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 2805,
-      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
-      "city": "Talence",
-      "rent": 39486,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805",
-      "first_seen": "2026-12-23T13:54:24.894249+00:00"
     },
     {
       "tool": 48,
