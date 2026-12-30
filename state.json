@@ -53,6 +53,16 @@
     },
     {
       "tool": 48,
+      "id": 1707,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "city": "Talence",
+      "rent": 37500,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707",
+      "first_seen": "2026-12-23T14:12:24.892870+00:00"
+    },
+    {
+      "tool": 48,
       "id": 1438,
       "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
       "city": "Talence",
@@ -70,16 +80,6 @@
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1459",
       "first_seen": "2026-12-23T13:56:22.282889+00:00"
-    },
-    {
-      "tool": 48,
-      "id": 1707,
-      "address": "AVENUE COLLEGNO 33400 TALENCE",
-      "city": "Talence",
-      "rent": 37500,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707",
-      "first_seen": "2026-12-23T14:12:24.892870+00:00"
     },
     {
       "tool": 48,
